@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register - Student Notes Sharing System</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-role="public">
+<div class="auth-box"><div class="card">
+<h1>Create account</h1><p class="sub">Register as a student</p>
+<div id="msg" class="msg"></div>
+<form id="f" novalidate>
+<label for="name">Full name</label><input id="name" required maxlength="100">
+<label for="email">Email</label><input id="email" type="email" required>
+<label for="password">Password (min 8 characters)</label><input id="password" type="password" minlength="8" autocomplete="new-password" required>
+<label for="branch">Branch</label><select id="branch" required></select>
+<label for="semester">Semester</label><select id="semester" required></select>
+<p><button class="btn" style="width:100%" id="btn">Register</button></p>
+</form>
+<p style="text-align:center;margin:0">Already registered? <a href="/index.html">Login</a></p>
+</div></div>
+<script src="/js/api.js"></script>
+<script src="/js/layout.js"></script>
+<script src="/js/register.js"></script>
+</body>
+</html>

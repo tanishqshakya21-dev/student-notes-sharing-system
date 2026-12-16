@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upload note - Student Notes Sharing System</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-role="student">
+<div class="container"><h1 id="title">Upload a note</h1><div class="card">
+<div id="msg" class="msg"></div>
+<form id="f" novalidate>
+<label for="title_in">Title</label><input id="title_in" maxlength="200" required>
+<label for="description">Description</label><textarea id="description" maxlength="2000"></textarea>
+<div class="row"><div><label for="branch">Branch</label><select id="branch" required></select></div>
+<div><label for="semester">Semester</label><select id="semester" required></select></div>
+<div><label for="subject">Subject</label><select id="subject" required></select></div>
+<div><label for="unit">Unit</label><select id="unit" required></select></div></div>
+<div id="fileWrap"><label for="file">File (PDF, DOC, DOCX, PPT, PPTX - max 10 MB)</label><input id="file" type="file" accept=".pdf,.doc,.docx,.ppt,.pptx"></div>
+<p style="color:var(--muted);font-size:.85rem">By uploading you confirm that you have the right to share this material. Uploaded notes are visible to all students.</p>
+<p><button class="btn" id="btn">Upload</button></p></form></div></div>
+<script src="/js/api.js"></script>
+<script src="/js/layout.js"></script>
+<script src="/js/categories.js"></script>
+<script src="/js/upload.js"></script>
+</body>
+</html>

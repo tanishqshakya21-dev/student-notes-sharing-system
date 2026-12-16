@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin panel - Student Notes Sharing System</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-role="admin">
+<div class="container"><h1>Administrator panel</h1>
+<div class="grid cols-4" id="stats"></div><br>
+<div class="tabs"><button data-tab="users" class="active">Users</button><button data-tab="notes">Notes moderation</button><button data-tab="categories">Categories</button></div>
+<div id="msg" class="msg"></div><div class="card"><div id="tab" class="table-wrap"></div></div></div>
+<script src="/js/api.js"></script>
+<script src="/js/layout.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

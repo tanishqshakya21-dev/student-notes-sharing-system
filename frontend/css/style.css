@@ -1,0 +1,41 @@
+:root{--primary:#2b3a8c;--primary-d:#1f2a66;--bg:#f4f6fb;--card:#fff;--text:#1d2433;--muted:#667085;--line:#e1e5ef;--ok:#1b7f45;--err:#b42318;--warn:#b54708}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+a{color:var(--primary)}
+.nav{background:var(--primary);color:#fff;display:flex;align-items:center;gap:6px;padding:0 20px;flex-wrap:wrap;min-height:54px}
+.nav .brand{font-weight:700;margin-right:18px;color:#fff;text-decoration:none;font-size:1.05rem}
+.nav a.link{color:#dfe5ff;text-decoration:none;padding:16px 12px;font-size:.95rem}
+.nav a.link:hover,.nav a.link.active{color:#fff;background:var(--primary-d)}
+.nav .spacer{flex:1}
+.nav .who{font-size:.85rem;color:#dfe5ff;margin-right:10px}
+.container{max-width:1050px;margin:24px auto;padding:0 16px}
+h1{font-size:1.5rem;margin:0 0 14px}h2{font-size:1.15rem;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:16px}
+.grid{display:grid;gap:14px}.grid.cols-3{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.grid.cols-4{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.stat{text-align:center}.stat .n{font-size:2rem;font-weight:700;color:var(--primary)}.stat .l{color:var(--muted);font-size:.9rem}
+label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:9px 10px;border:1px solid #c9d0e0;border-radius:7px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid #b8c3f5;border-color:var(--primary)}
+textarea{min-height:80px;resize:vertical}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.btn{display:inline-block;background:var(--primary);color:#fff;border:0;border-radius:7px;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--primary-d)}.btn:disabled{opacity:.6;cursor:wait}
+.btn.sec{background:#fff;color:var(--primary);border:1px solid var(--primary)}.btn.danger{background:var(--err)}.btn.warn{background:var(--warn)}.btn.small{padding:5px 10px;font-size:.85rem}
+.msg{padding:10px 12px;border-radius:7px;margin:12px 0;font-size:.92rem;display:none}
+.msg.show{display:block}.msg.ok{background:#e7f6ed;color:var(--ok);border:1px solid #b7e2c6}.msg.err{background:#fdeceb;color:var(--err);border:1px solid #f4c3bf}
+.auth-box{max-width:440px;margin:7vh auto;padding:0 16px}.auth-box .card{padding:26px}
+.auth-box h1{text-align:center;margin-bottom:4px}.auth-box .sub{text-align:center;color:var(--muted);margin:0 0 10px}
+.note-card h3{margin:0 0 4px;font-size:1.05rem}.note-card .meta{color:var(--muted);font-size:.85rem}
+.note-card p{margin:8px 0;color:#344054;font-size:.92rem}
+.tag{display:inline-block;background:#eaefff;color:var(--primary);border-radius:20px;padding:1px 10px;font-size:.78rem;margin:2px 4px 2px 0}
+.tag.Published{background:#e7f6ed;color:var(--ok)}.tag.Removed{background:#fdeceb;color:var(--err)}.tag.Review{background:#fff3e0;color:var(--warn)}
+table{width:100%;border-collapse:collapse;font-size:.9rem}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{background:#f0f3fb}.table-wrap{overflow-x:auto}
+.tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}.tabs button{border:1px solid var(--line);background:#fff;padding:8px 16px;border-radius:7px;cursor:pointer;font:inherit}
+.tabs button.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.pager{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:12px}
+.empty{text-align:center;color:var(--muted);padding:28px}
+.detail dl{display:grid;grid-template-columns:140px 1fr;gap:6px 12px;margin:0}.detail dt{font-weight:600;color:var(--muted)}.detail dd{margin:0}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.inline{display:flex;gap:8px;flex-wrap:wrap;align-items:end}.inline>*{flex:1;min-width:140px}.inline .btn{flex:0 0 auto}
+@media(max-width:600px){.nav a.link{padding:10px 8px}.detail dl{grid-template-columns:1fr}}

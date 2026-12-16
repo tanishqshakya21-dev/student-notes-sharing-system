@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard - Student Notes Sharing System</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-role="student">
+<div class="container">
+<h1>Welcome, <span id="hello"></span></h1>
+<div class="card"><h2>Quick search</h2><form id="q" class="inline"><input id="kw" placeholder="Search notes by title, description or subject"><button class="btn">Search</button></form>
+<div class="actions"><a class="btn sec" href="/upload.html">Upload a note</a><a class="btn sec" href="/my-uploads.html">My uploads</a></div></div>
+<h2>Latest notes</h2><div id="list" class="grid cols-3"></div></div>
+<script src="/js/api.js"></script>
+<script src="/js/layout.js"></script>
+<script src="/js/noteCard.js"></script>
+<script src="/js/dashboard.js"></script>
+</body>
+</html>

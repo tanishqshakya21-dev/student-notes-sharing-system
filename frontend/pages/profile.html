@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile - Student Notes Sharing System</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-role="any">
+<div class="container"><h1>My profile</h1>
+<div class="card"><h2>Details</h2><div id="msg" class="msg"></div><form id="f" novalidate>
+<label for="email">Email (cannot be changed)</label><input id="email" disabled>
+<label for="name">Name</label><input id="name" required maxlength="100">
+<div class="row"><div><label for="branch">Branch</label><select id="branch"></select></div><div><label for="semester">Semester</label><select id="semester"></select></div></div>
+<p><button class="btn">Save changes</button></p></form></div>
+<div class="card"><h2>Change password</h2><div id="pmsg" class="msg"></div><form id="pf" novalidate>
+<label for="oldPassword">Old password</label><input id="oldPassword" type="password" autocomplete="current-password">
+<label for="newPassword">New password (min 8 characters)</label><input id="newPassword" type="password" autocomplete="new-password">
+<p><button class="btn">Change password</button></p></form></div></div>
+<script src="/js/api.js"></script>
+<script src="/js/layout.js"></script>
+<script src="/js/profile.js"></script>
+</body>
+</html>
